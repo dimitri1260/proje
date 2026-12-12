@@ -67,6 +67,19 @@ Oyuncu hareketi, kayıt sistemi, kamera, araçlar ve ağ bağlantılarının bir
 
 Önceki Arena 23.3 FINAL sürümünde 107 otomatik testin ve üretim derlemesinin başarılı olduğu bildirilmişti. Arena 23.3.1’de `npm ci`, `npm run build` ve `TUM-TESTLER.cmd` çalıştırıldı; **11 test grubunun tamamı geçti**.
 
+Oyun öncelikli olarak bilgisayarda klavye ve fareyle oynanmak üzere geliştirilmiştir. Küçük ekranlarda ana menü
+butonlarının üst üste binmesini engelleyen düzenleme ve GitHub Pages'te çevrimiçi lobi oluşturulurken Render
+adresine yönlendirme düzeltmesi tamamlanmıştır.
+
+GitHub Pages için doğrulanmış Lighthouse emülasyon sonuçları: masaüstünde Performance 59, Accessibility 100,
+Best Practices 100 ve SEO 90; mobilde Performance 31, Accessibility 100, Best Practices 100 ve SEO 90.
+Masaüstü 1350×940 ve mobil 412×823 emülasyonunda sırasıyla FCP 0,9 s / 3,9 s, LCP 1,6 s / 8,7 s,
+TBT 1,19 s / 4,91 s ve CLS 0 / 0 ölçülmüş, bunlar gerçek telefon performansı değildir.
+
+Düşük grafik 111–132 FPS örneği gerçek Chrome raporunda bulunmuştur. 144 FPS örnekleri eski otomatik/özel
+raporlarda geçmektedir; cihaz modeli, CPU/GPU ve gerçek masaüstü konfigürasyonu belirtilmediği için 23.3.1
+cihaz performansı olarak sunulmaz.
+
 Arena 23.3’te iki bağımsız oyun oturumuyla 2/8 lobi, karakter eşitleme, araç seçimi, sürücü-yolcu senkronizasyonu, botlu Kum Vadisi karşılaşması ve kampüse dönüş kontrol edildi. Test sırasında araç göstergesi `2/4` koltuk gösterdi; dört koltuğun tamamı ve iki aracın aynı anda bağımsız sürülmesi bu testte doğrulanmadı. Bu tam iki oyunculu test 23.3.1 afiş güncellemesinden önce yapıldı.
 
 Arena 23.3.1 GitHub Pages’te ve mevcut Render hizmetinde yayımlandı. İki canlı sitede oyun ekranı açıldı ve beş yeni afişin her biri HTTP 200 ile yüklendi. Render sağlık kontrolü de HTTP 200 döndürdü. Bu güncellemede yeni oyun mekaniği eklenmedi.
