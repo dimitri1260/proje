@@ -42,7 +42,7 @@ Kaynakta kullanılan çalışma zamanı bağımlılıkları ve amaçları:
 - **`@fontsource/barlow-condensed`:** yerel Barlow Condensed font dosyaları.
 - **Node.js:** Render üzerinde çalışan çevrimiçi oda ve oyun sunucusu.
 
-Geliştirme/derleme araçları: **Vite** geliştirme sunucusu ve paketleme; **TypeScript** tür denetimi; **`@vitejs/plugin-react`** React dönüşümü; **`@types/*`** tür tanımları; **`@resvg/resvg-js`** üretim betiklerinde SVG'yi görsele dönüştürme.
+Geliştirme/derleme araçları: **Vite** geliştirme sunucusu ve paketleme; **TypeScript** tür denetimi; **`@vitejs/plugin-react`** React dönüşümü; **`@types/react`**, **`@types/react-dom`** ve **`@types/three`** ilgili kütüphanelerin TypeScript türleri; **`@resvg/resvg-js`** üretim betiklerinde SVG'yi görsele dönüştürme.
 
 **En fazla üç kütüphane koşulu:** İlk izlenen kaynak paket tanımı ile Arena 23.3 sürümünün `package.json` dosyası karşılaştırıldığında bağımlılık listeleri aynıdır; Arena 23.3 yeni npm paketi eklememiştir. Depodaki ilk paket tanımı öğretmenin en erken kaynak sürümünü göstermediğinden, bu karşılaştırma mevcut paketlerin hangilerinin öğretmen sürümünden geldiğini tek başına kanıtlamaz. Şu an kaynakta 7 çalışma zamanı ve 7 geliştirme bağımlılığı bulunur. Sınır tüm paketleri kapsıyorsa proje mevcut haliyle üçü aşar; öğrenci tarafından eklenen yeni paket sayısı kısıtıysa bu sürümde yeni ekleme yoktur. Çalışan bağımlılıkları kaldırmayın; koşulun kapsamını öğretmenle netleştirin.
 
