@@ -1,0 +1,1 @@
+export{i as oyunuKaydet}from"./App-Bcmsvxx5.js";
