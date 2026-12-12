@@ -32,6 +32,11 @@ kaynağı ve lisansı. Kendi ürettiği görseller `public/ogrenci/` klasöründ
 | Ne | Kaynak | Lisans |
 | --- | --- | --- |
 | Fenerbahçe bayrağı (`public/ogrenci/fenerbahce-bayrak.png`) | Kullanıcının paylaştığı bayrak ekran görüntüsünden kırpılıp düzleştirildi | Proje sahibi bu projede ve yayında kullanım iznini doğruladı; açık lisans değildir ve başka kullanımlara izin vermez |
+| ArenaSile Garaj afişi (`public/ogrenci/garaj-afis.svg`) | Özgün SVG vektör tasarımı; garaj etkileşim alanı. Kompozisyon ve metin ChatGPT desteğiyle hazırlandı; dış görsel yok | Bu teslim için oluşturuldu; ayrı bir açık lisans beyanı yapılmıyor |
+| Sportif Arena afişi (`public/ogrenci/sportif-arena.svg`) | Özgün SVG vektör tasarımı; Spor Salonu yanındaki etkinlik alanı. Kompozisyon ve metin ChatGPT desteğiyle hazırlandı; dış görsel yok | Bu teslim için oluşturuldu; ayrı bir açık lisans beyanı yapılmıyor |
+| Parkur Yarışması afişi (`public/ogrenci/parkur-yarismasi.svg`) | Özgün SVG vektör tasarımı; parkur başlangıç alanı. Kompozisyon ve metin ChatGPT desteğiyle hazırlandı; dış görsel yok | Bu teslim için oluşturuldu; ayrı bir açık lisans beyanı yapılmıyor |
+| Kampüsü Keşfet afişi (`public/ogrenci/kampusu-kesfet.svg`) | Özgün SVG vektör tasarımı; kampüs içi keşif güzergâhı. Kompozisyon ve metin ChatGPT desteğiyle hazırlandı; dış görsel yok | Bu teslim için oluşturuldu; ayrı bir açık lisans beyanı yapılmıyor |
+| Arkadaşlarınla Oyna afişi (`public/ogrenci/arkadaslarinla-oyna.svg`) | Özgün SVG vektör tasarımı; Sosyal Merkez yakınındaki çevrimiçi buluşma alanı. Kompozisyon ve metin ChatGPT desteğiyle hazırlandı; dış görsel yok | Bu teslim için oluşturuldu; ayrı bir açık lisans beyanı yapılmıyor |
 
 ## Yükseklik verisi için zorunlu kaynak gösterimi
 
@@ -63,4 +68,4 @@ Arena 22.5 • Dört araç modeli kullanıcının sağladığı fotoğraflardan 
 
 - `public/ogrenci/ornek-afis.png`: ArenaSile tanıtım/katkı afişi; kullanıcı tarafından onaylanan, oyun ekran görüntüsünden uyarlanan tasarım. Proje sahibi afişteki görsel öğelerin ve katkı adının bu oyunda/yayında kullanımı için izin bulunduğunu doğruladı; bu, açık lisans veya başka kullanımlar için izin anlamına gelmez.
 
-Arena 23.3: `public/ogrenci/ornek-afis.png` son onaylanan katkı afişiyle değiştirildi (Katkıda bulunan: Mert Cumhur Kelle; oyun ekran görüntüsü referanslı, ChatGPT ile düzenlendi).
+Arena 23.3.1: `public/ogrenci/ornek-afis.png` son onaylanan katkı afişiyle değiştirildi (Katkıda bulunan: Mert Cumhur Kelle; oyun ekran görüntüsü referanslı, ChatGPT ile düzenlendi).

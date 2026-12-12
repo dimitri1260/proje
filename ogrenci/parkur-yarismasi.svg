@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020">
+  <rect width="720" height="1020" fill="#f7f0e1"/>
+  <path d="M0 0h720v30H0z" fill="#1d1a16"/>
+  <path d="M50 64h620v892H50z" fill="none" stroke="#1d1a16" stroke-width="4"/>
+  <path d="M88 94h544v12H88z" fill="#e2553a"/>
+  <text x="360" y="186" text-anchor="middle" fill="#1d1a16" font-family="Arial, sans-serif" font-size="87" font-weight="900" letter-spacing="4">PARKUR</text>
+  <text x="360" y="266" text-anchor="middle" fill="#e2553a" font-family="Arial, sans-serif" font-size="55" font-weight="900" letter-spacing="3">YARIŞMASI</text>
+  <path d="M100 306h520v6H100z" fill="#1d1a16"/>
+  <path d="M83 762l102-161 72 76 83-171 74 105 85-120 138 271z" fill="#1d1a16"/>
+  <path d="M90 756l95-150 69 70 86-151 74 95 86-105 116 241z" fill="#e2553a"/>
+  <path d="M84 772h548v20H84z" fill="#1d1a16"/>
+  <path d="M127 692h66v10h-66zM242 657h68v10h-68zM358 640h69v10h-69zM477 628h64v10h-64z" fill="#ffcc33"/>
+  <path d="M153 716l22-22 22 22v31h-44zM286 666l22-22 22 22v35h-44zM425 678l22-22 22 22v41h-44z" fill="#ffcc33"/>
+  <path d="M548 487h92v76h-92z" fill="#1d1a16"/>
+  <path d="M548 487h46v38h-46zM594 525h46v38h-46z" fill="#f7f0e1"/>
+  <path d="M594 487h46v38h-46zM548 525h46v38h-46z" fill="#ffcc33"/>
+  <path d="M116 441h114v72H116z" fill="#ffcc33"/>
+  <path d="M136 477h74" stroke="#1d1a16" stroke-width="9" stroke-linecap="round"/>
+  <path d="M189 455l24 22-24 22" fill="none" stroke="#1d1a16" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="360" y="866" text-anchor="middle" fill="#1d1a16" font-family="Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="1">KONTROL NOKTALARINI TOPLA</text>
+  <text x="360" y="918" text-anchor="middle" fill="#e2553a" font-family="Arial, sans-serif" font-size="31" font-weight="900" letter-spacing="3">BAŞLA • YARIŞ • TAMAMLA</text>
+</svg>

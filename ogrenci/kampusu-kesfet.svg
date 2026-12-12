@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020">
+  <rect width="720" height="1020" fill="#1d1a16"/>
+  <path d="M0 0h720v28H0zM0 992h720v28H0z" fill="#e2553a"/>
+  <path d="M48 60h624v900H48z" fill="none" stroke="#f7f0e1" stroke-width="3"/>
+  <text x="360" y="154" text-anchor="middle" fill="#ffcc33" font-family="Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="7">ŞİLE KAMPÜSÜ</text>
+  <text x="360" y="252" text-anchor="middle" fill="#f7f0e1" font-family="Arial, sans-serif" font-size="65" font-weight="900" letter-spacing="1">KAMPÜSÜ</text>
+  <text x="360" y="332" text-anchor="middle" fill="#e2553a" font-family="Arial, sans-serif" font-size="79" font-weight="900" letter-spacing="3">KEŞFET</text>
+  <path d="M112 394h496v4H112z" fill="#ffcc33"/>
+  <path d="M86 741l121-161 94 93 111-184 90 116 134-108v272H86z" fill="#e2553a"/>
+  <path d="M86 741l121-161 44 43-89 118zM301 673l111-184 46 59-100 125zM502 605l134-108v244H502z" fill="#ffcc33"/>
+  <path d="M115 740v-136h88v136zM228 740V627h80v113zM343 740V571h91v169zM462 740V622h78v118zM564 740V577h48v163z" fill="#f7f0e1"/>
+  <path d="M128 628h18v30h-18zM164 628h18v30h-18zM240 649h18v26h-18zM276 649h18v26h-18zM360 594h18v29h-18zM399 594h18v29h-18zM476 645h18v27h-18zM579 600h18v27h-18z" fill="#1d1a16"/>
+  <path d="M100 778c92-39 141 44 226 3s130-42 202 0 111 24 126 12" fill="none" stroke="#ffcc33" stroke-width="12" stroke-linecap="round" stroke-dasharray="3 24"/>
+  <circle cx="469" cy="778" r="17" fill="#f7f0e1" stroke="#1d1a16" stroke-width="7"/>
+  <path d="M560 437l13 38 40 1-32 24 12 39-33-23-33 23 12-39-32-24 40-1z" fill="#ffcc33"/>
+  <text x="360" y="873" text-anchor="middle" fill="#f7f0e1" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="1">GÖREVLER • SÜRPRİZLER</text>
+  <text x="360" y="919" text-anchor="middle" fill="#ffcc33" font-family="Arial, sans-serif" font-size="32" font-weight="900" letter-spacing="3">YENİ YERLER SENİ BEKLİYOR</text>
+</svg>

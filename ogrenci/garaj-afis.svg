@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020">
+  <rect width="720" height="1020" fill="#1d1a16"/>
+  <path d="M0 0h720v28H0zM0 992h720v28H0z" fill="#ffcc33"/>
+  <path d="M42 54h636v912H42z" fill="none" stroke="#f7f0e1" stroke-width="3"/>
+  <path d="M74 104h572v12H74z" fill="#e2553a"/>
+  <text x="360" y="185" text-anchor="middle" fill="#f7f0e1" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="8">ARENASİLE</text>
+  <text x="360" y="282" text-anchor="middle" fill="#ffcc33" font-family="Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="3">GARAJ</text>
+  <path d="M145 374h430l-34-72H179z" fill="#e2553a"/>
+  <path d="M165 374v270h390V374" fill="#f7f0e1"/>
+  <path d="M194 406h332v238H194z" fill="#1d1a16"/>
+  <path d="M217 429h286v191H217z" fill="#2b2721" stroke="#ffcc33" stroke-width="5"/>
+  <path d="M360 431v187" stroke="#ffcc33" stroke-width="4" stroke-dasharray="12 12"/>
+  <path d="M228 588l38-70h62l38 70v27H228z" fill="#e2553a"/>
+  <path d="M273 529h47l21 42h-91z" fill="#f7f0e1"/>
+  <path d="M235 584h123" stroke="#ffcc33" stroke-width="8"/>
+  <circle cx="258" cy="609" r="15" fill="#1d1a16" stroke="#f7f0e1" stroke-width="6"/>
+  <circle cx="334" cy="609" r="15" fill="#1d1a16" stroke="#f7f0e1" stroke-width="6"/>
+  <path d="M389 588l38-70h62l38 70v27H389z" fill="#ffcc33"/>
+  <path d="M434 529h47l21 42h-91z" fill="#f7f0e1"/>
+  <path d="M396 584h123" stroke="#e2553a" stroke-width="8"/>
+  <circle cx="419" cy="609" r="15" fill="#1d1a16" stroke="#f7f0e1" stroke-width="6"/>
+  <circle cx="495" cy="609" r="15" fill="#1d1a16" stroke="#f7f0e1" stroke-width="6"/>
+  <path d="M112 682h496v4H112z" fill="#e2553a"/>
+  <text x="360" y="767" text-anchor="middle" fill="#f7f0e1" font-family="Arial, sans-serif" font-size="39" font-weight="700" letter-spacing="2">ARACINI SEÇ</text>
+  <path d="M208 805h304v76H208z" fill="#ffcc33"/>
+  <text x="360" y="856" text-anchor="middle" fill="#1d1a16" font-family="Arial, sans-serif" font-size="37" font-weight="900" letter-spacing="3">YOLA ÇIK</text>
+  <path d="M134 915h452" stroke="#f7f0e1" stroke-width="3" opacity=".55"/>
+</svg>

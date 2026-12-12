@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1020" viewBox="0 0 720 1020">
+  <rect width="720" height="1020" fill="#ffcc33"/>
+  <path d="M0 0h720v30H0zM0 990h720v30H0z" fill="#1d1a16"/>
+  <path d="M48 62h624v896H48z" fill="none" stroke="#1d1a16" stroke-width="4"/>
+  <text x="360" y="151" text-anchor="middle" fill="#e2553a" font-family="Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="5">AYNI KAMPÜSTE</text>
+  <text x="360" y="230" text-anchor="middle" fill="#1d1a16" font-family="Arial, sans-serif" font-size="50" font-weight="900" letter-spacing="1">ARKADAŞLARINLA</text>
+  <text x="360" y="306" text-anchor="middle" fill="#e2553a" font-family="Arial, sans-serif" font-size="83" font-weight="900" letter-spacing="5">OYNA</text>
+  <path d="M115 361h490v5H115z" fill="#1d1a16"/>
+  <path d="M178 650c0-96 48-158 116-158s116 62 116 158v64H178z" fill="#1d1a16"/>
+  <circle cx="294" cy="443" r="59" fill="#f7f0e1" stroke="#1d1a16" stroke-width="12"/>
+  <path d="M410 652c0-84 42-140 102-140s102 56 102 140v62H410z" fill="#e2553a" stroke="#1d1a16" stroke-width="10"/>
+  <circle cx="512" cy="452" r="52" fill="#f7f0e1" stroke="#1d1a16" stroke-width="10"/>
+  <path d="M208 566l45 44M380 566l-45 44M452 566l38 38M570 566l-38 38" stroke="#ffcc33" stroke-width="12" stroke-linecap="round"/>
+  <path d="M250 741h238v72H250z" fill="#1d1a16"/>
+  <text x="369" y="790" text-anchor="middle" fill="#f7f0e1" font-family="Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="3">LOBI KUR</text>
+  <path d="M171 851h378v4H171z" fill="#e2553a"/>
+  <text x="360" y="907" text-anchor="middle" fill="#1d1a16" font-family="Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="1">KODUNU PAYLAŞ • BULUŞ</text>
+</svg>

@@ -30,10 +30,22 @@ Renkli, sade, düşük poligonlu 3B görünüm; kampüste üçüncü şahıs kam
 
 **Öğrencinin ekledikleri:** dört araç modeli üretim betikleriyle, kullanıcı fotoğrafları yalnızca görsel referans olarak kullanılarak hazırlanmıştır. Nizamiyedeki bayrak kullanıcı tarafından sağlanan bir görselden düzenlenmiştir; kampüs panosundaki `ornek-afis.png`, oyun ekran görüntüsü referans alınarak ChatGPT desteğiyle düzenlenen katkı afişidir.
 
+Bu teslimde beş yeni, özgün SVG tanıtım afişi eklendi. Tasarımlar bu çalışma için yazılan vektör şekil ve metinlerden oluşur; internetten veya hazır görsel kaynağından içerik alınmadı. Yapay zekâ kompozisyon ve metin taslağına destek verdi; görseller dışarıdan alınmış yapay zekâ görsel dosyaları değildir.
+
+Bu beş afiş için ayrı bir açık lisans beyanı yapılmıyor; kaynak ve kullanım notları `CREDITS.md` dosyasındadır.
+
+| Dosya | Üretim ve kullanım yeri |
+| --- | --- |
+| `garaj-afis.svg` | Özgün SVG vektör tasarımı; garaj etkileşim alanına yakın. Yapay zekâ, kompozisyon ve metin geliştirmesine destek oldu. |
+| `sportif-arena.svg` | Özgün SVG vektör tasarımı; Spor Salonu yanındaki sportif etkinlik alanına yakın. Yapay zekâ, kompozisyon ve metin geliştirmesine destek oldu. |
+| `parkur-yarismasi.svg` | Özgün SVG vektör tasarımı; parkur başlangıcına yakın. Yapay zekâ, kompozisyon ve metin geliştirmesine destek oldu. |
+| `kampusu-kesfet.svg` | Özgün SVG vektör tasarımı; kampüs içi keşif güzergâhında. Yapay zekâ, kompozisyon ve metin geliştirmesine destek oldu. |
+| `arkadaslarinla-oyna.svg` | Özgün SVG vektör tasarımı; Sosyal Merkez yakınındaki çevrimiçi buluşma alanında. Yapay zekâ, kompozisyon ve metin geliştirmesine destek oldu. |
+
 `CREDITS.md` kaynakları ve izinleri kaydeder: OpenStreetMap ODbL 1.0; arazi verisi zorunlu atıfla; Barlow Condensed SIL Open Font License 1.1. Proje sahibi bayrak ve afişin yalnızca bu proje ve yayında kullanımına izin vermiştir; bu varlıklar açık lisanslı değildir ve izin başka kullanımlara genellenmez. Geliştirme notları ChatGPT desteğini kod inceleme/düzeltmelerinde de kaydeder; oyun bütünüyle yapay zekâ tarafından üretilmemiştir. Bu raporun güncel metni de ChatGPT desteğiyle düzenlenmiştir.
 
 ## Teknolojiler ve kütüphaneler
-TypeScript, React 19 ve Vite; 3B sahne için Three.js, React Three Fiber ve Drei; arayüz durumu için Zustand. Çevrimiçi oyun hizmeti Node.js ile çalışır. Arena 23.3, ilk izlenen kaynak paket tanımına kıyasla yeni npm bağımlılığı eklememiştir; bu karşılaştırma öğretmenin en erken sürümündeki paketleri tek başına belirlemez. Kaynakta 7 çalışma zamanı ve 7 geliştirme bağımlılığı vardır. Üç kütüphane sınırı tüm bağımlılıkları kapsıyorsa mevcut paket sayısı bu sınırı aşar; çalışan paketler bu nedenle kaldırılmamıştır. GitHub Pages statik oyunu sunar; çevrimiçi giriş [arenasile.onrender.com](https://arenasile.onrender.com/) adresine yönlendirilir.
+TypeScript, React 19 ve Vite; 3B sahne için Three.js, React Three Fiber ve Drei; arayüz durumu için Zustand. Çevrimiçi oyun hizmeti Node.js ile çalışır. Arena 23.3.1, ilk izlenen kaynak paket tanımına kıyasla yeni npm bağımlılığı eklememiştir; bu karşılaştırma öğretmenin en erken sürümündeki paketleri tek başına belirlemez. Kaynakta 7 çalışma zamanı ve 7 geliştirme bağımlılığı vardır. Üç kütüphane sınırı tüm bağımlılıkları kapsıyorsa mevcut paket sayısı bu sınırı aşar; çalışan paketler bu nedenle kaldırılmamıştır. GitHub Pages statik oyunu sunar; çevrimiçi giriş [arenasile.onrender.com](https://arenasile.onrender.com/) adresine yönlendirilir.
 
 ## Beş adımlık yapım planı
 Bu adımlar tamamlanan geliştirmeleri geriye dönük özetler; promptlar her aşamanın hedefini kısaca ifade eder.
