@@ -43,7 +43,7 @@ Altı öğrenci afişi `public/ogrenci/` klasöründedir: `ornek-afis.png`, `gar
 - **Vite:** geliştirme sunucusu ve üretim derlemesi.
 - **Node.js:** çevrimiçi oda ve oyun eşitleme sunucusu.
 
-GitHub Pages, derlenmiş statik oyunu sunar ve Node.js sunucusu çalıştırmaz. Bu yüzden çevrimiçi oda hizmeti ayrı olarak Render’da çalışır. Mevcut kaynakta yedi çalışma zamanı ve yedi geliştirme bağımlılığı bulunur. Kayıtlı paket karşılaştırmasında Arena 23.3 için yeni npm bağımlılığı eklenmediği görülür; ancak öğretmenin en eski sürümündeki paket listesi ayrı olarak doğrulanamadığından hangi paketlerin temel oyundan geldiğini kesin ayırmak ve üç kütüphane koşuluna uyulduğunu iddia etmek mümkün değildir.
+GitHub Pages, derlenmiş statik oyunu sunar ve Node.js sunucusu çalıştırmaz. Bu yüzden çevrimiçi oda hizmeti ayrı olarak Render’da çalışır. Mevcut kaynakta yedi çalışma zamanı ve yedi geliştirme bağımlılığı bulunur; doğrudan bağımlılıkların tam lisans listesi ve kilitli geçişli lisans özeti `CREDITS.md` dosyasındadır. Depodaki ilk izlenen paket tanımı bu sürümle aynı doğrudan bağımlılıkları içerir, ancak öğretmenin en eski sürümünü doğrulamaz. Hangi paketlerin temel oyundan geldiği ve öğrenci tarafından eklenen paket sayısı bu nedenle kesin belirlenemiyor. Koşul tüm doğrudan paketleri kapsıyorsa 14 bağımlılık üçü aşar; koşula uyulduğu iddia edilmemektedir.
 
 ## Yapay zekâ ile çalışma ve tasarım kararları
 
@@ -77,9 +77,10 @@ Arena 23.3.1 GitHub Pages’te ve mevcut Render hizmetinde yayımlandı. İki ca
 - **Mapzen / Terrain Tiles:** arazi yüksekliği; `CREDITS.md` dosyasındaki gerekli kaynak gösterimi korunur.
 - **Kenney Mini Characters:** karakter modelleri; CC0 1.0.
 - **Barlow Condensed:** SIL Open Font License 1.1.
-- **Kod:** proje kodu MIT lisanslıdır (`LICENSE`). `CREDITS.md`, Three.js, React, React Three Fiber, Drei, Zustand ve Vite için MIT lisansı belirtir; diğer paketlerin lisansları kendi paket kayıtlarından doğrulanmalıdır.
-- **Öğrenci görselleri:** beş yeni SVG bu proje için oluşturuldu; ayrı bir açık lisans beyanı yoktur. `ornek-afis.png` için proje sahibi yalnızca bu proje ve yayında kullanım iznini doğrulamıştır.
-- **Fenerbahçe bayrağı:** proje sahibi bu projede ve yayında kullanım iznini doğrulamıştır. Bu, hak sahibinin izni veya açık lisans kanıtı değildir; izin başka kullanımlara genellenmez.
-- **Araç modelleri:** kaynak kodla üretilmiştir; referans fotoğraflar ve logolar oyun dosyalarına eklenmemiştir.
+- **Kod ve bağımlılıklar:** proje kaynak kodu MIT lisanslıdır (`LICENSE`). `CREDITS.md`, tüm doğrudan çalışma zamanı ve geliştirme paketlerinin lisanslarını, ayrıca kilitli geçişli lisans türlerini listeler; burada MIT, Apache 2.0, MPL 2.0, OFL 1.1, BSD-3-Clause ve ISC bulunur.
+- **Öğrenci görselleri:** beş yeni SVG bu proje için oluşturuldu; ayrı bir açık lisans beyanı yoktur. `ornek-afis.png` için proje sahibinin bu proje ve yayındaki kullanım onayı, hak sahibi izni veya açık lisans değildir.
+- **Fenerbahçe bayrağı:** mevcut oyunda korunur. Proje sahibinin bu projede ve yayında kullanım onayı vardır; bu, hak sahibinin izni veya açık lisans kanıtı değildir. Hak sahibinden ayrıca izin doğrulanmamıştır.
+- **Araçlar:** dört özel GLB model öğrenci tarafından `scripts/arac-uret.mjs` ile üretildi; Kenney Car Kit modelleri değildir. Kenney CC0 bildirimi yalnızca `Textures/colormap.png` dokusuna uygulanır. Üretim betiğinin kodu MIT kapsamındadır; GLB çıktıları için CREDITS’te ayrıca belirtilmeyen bir lisans veya hak varsayılmaz.
+- **Arazi:** Mapzen / Terrain Tiles kaynak gösterimleri korunur. Veriler birden fazla kaynaktan türetildiği için her karonun alt kaynak lisansı ayrı doğrulanmamış, tek bir genel lisans iddia edilmemiştir.
 
 Ayrıntılı kaynak ve izin kayıtları [`CREDITS.md`](CREDITS.md) dosyasındadır.

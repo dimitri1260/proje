@@ -27,8 +27,19 @@ The MIT licence above covers the code of this project (src/, scripts/ and the
 configuration files). It does not cover the following, which keep their own
 licences; see CREDITS.md for every source:
 
-- Assets: the character and car models in public/varliklar/ (Kenney, CC0 1.0)
-  and the Barlow Condensed typeface (SIL Open Font License 1.1).
+- Assets with their own licences:
+  - Kenney "Mini Characters" 2.0 models and animations in
+    public/varliklar/karakter/ are CC0 1.0.
+  - The Kenney "Car Kit" 3.1 texture at
+    public/varliklar/araba/Textures/colormap.png is CC0 1.0. This notice does
+    not apply to the four generated vehicle GLBs beside it.
+  - public/varliklar/araba/sedan.glb, hatchback-sports.glb, suv.glb and
+    van.glb were generated for this project by scripts/arac-uret.mjs and are
+    not Kenney Car Kit models. The generator source is project code covered by
+    the MIT licence above; that does not make the Kenney CC0 notice applicable
+    to these GLBs or establish a separate asset licence for them. See
+    CREDITS.md for their provenance and current licensing record.
+  - The Barlow Condensed typeface is under the SIL Open Font License 1.1.
 
 - Map data: the buildings, roads, gates and areas come from OpenStreetMap,
   © OpenStreetMap contributors, and are available under the Open Database
@@ -41,6 +52,12 @@ licences; see CREDITS.md for every source:
 
 - Elevation data: data/terrarium-*.png and the heights in src/veri/arazi.json
   come from Mapzen Terrain Tiles; the required attribution is in CREDITS.md
-  and on the game's credits screen.
+  and on the game's credits screen. Terrain Tiles combine source datasets with
+  potentially different terms. No single blanket licence or per-tile source
+  licence is asserted here unless independently verified in CREDITS.md.
 
-- Images that students add in public/ogrenci/ belong to the students who made them.
+- Student-created images in public/ogrenci/ belong to their creators. Images
+  based on third-party material have only the permissions and source status
+  stated in CREDITS.md; this MIT notice does not claim ownership of third-party
+  material or rights-holder permission for the Fenerbahçe flag or contribution
+  poster.
