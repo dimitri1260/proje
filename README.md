@@ -47,7 +47,7 @@ GitHub Pages, derlenmiş statik oyunu sunar ve Node.js sunucusu çalıştırmaz.
 
 ## Yapay zekâ ile çalışma ve tasarım kararları
 
-ChatGPT ve GitHub Copilot’tan fikirleri geliştirme, kodlama, hata ayıklama ve testleri düzenleme aşamalarında destek aldım. ChatGPT, ilk katkı afişinin görsel düzenlemesine ve beş SVG afişin vektör kodu/metin çalışmalarına da destek verdi. Geliştirme notlarında Antigravity kaynak paketinin kullanıldığı da kayıtlıdır. Proje fikirlerini seçme, oyun içinde deneme, hata bildirme ve son tasarım kararları bana aittir; yapay zekâ oyunun tamamını tek başına üretmedi.
+ChatGPT ve GitHub Copilot’tan fikirleri geliştirme, kodlama, hata ayıklama, test ve yayınlama aşamalarında destek aldım. ChatGPT, ilk katkı afişinin görsel düzenlemesine ve beş SVG afişin vektör kodu/metin çalışmalarına da destek verdi. Geliştirme notlarında Antigravity kaynak paketinin kullanıldığı da kayıtlıdır. Proje fikirlerini belirleme, özellik seçme, prompt hazırlama, oyun içinde deneme, hata bildirme ve son tasarım kararları bana aittir; yapay zekâ oyunun tamamını tek başına üretmedi.
 
 En çok işe yarayan promptlarım:
 
